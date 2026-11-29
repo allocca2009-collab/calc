@@ -9,6 +9,11 @@ resta nascosto */
 	overflow: hidden;
 }
 
+/* un'espressione Lunga va a capo invece di uscire dal riquadro */
+#display {
+	overflow-wrap: anywhere;
+}
+
 /* una sola regola per tutti i tasti, invece delle stesse classi ripetute venti
 volte */
 #tastiera .btn {
