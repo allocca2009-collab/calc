@@ -57,6 +57,12 @@ function gestisciTasto(valore) {
 			}
 			break;
 
+		case ',':
+			if (!espressione.includes(',')) {
+				espressione = espressione + ',';
+			}
+			break;
+
 		default:
 			if (espressione === '0' || espressione === 'Errore') {
 				espressione = valore;
